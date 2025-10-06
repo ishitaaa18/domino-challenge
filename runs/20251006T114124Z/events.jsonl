@@ -1,0 +1,5 @@
+{"tick": 0, "kind": "ALERT", "service": "frontend", "details": {"cause": "initial", "health": 0.6}}
+{"tick": 0, "kind": "DEGRADE", "service": "frontend", "details": {"from": 1.0, "to": 0.6}}
+{"tick": 2, "kind": "DEGRADE", "service": "cache", "details": {"from": 1.0, "to": 0.8510216292393047}}
+{"tick": 3, "kind": "DEGRADE", "service": "auth", "details": {"from": 1.0, "to": 0.7646601025154177}}
+{"tick": 3, "kind": "HEAL", "service": "frontend", "details": {"from": 0.6, "to": 0.9}}

@@ -1,0 +1,7 @@
+{
+    "auth": ["db"],
+    "db": [],
+    "cache": ["db"],
+    "api": ["auth", "cache"],
+    "frontend": ["api"]
+  }

@@ -1,0 +1,6 @@
+ticks: 30          # how many time steps to simulate
+threshold: 0.7     # failure threshold (0–1)
+alpha: 0.8         # propagation intensity
+cooldown: 3        # ticks after which healing starts
+heal_to: 0.9       # recovery level
+seed: 42           # random seed for reproducibility
