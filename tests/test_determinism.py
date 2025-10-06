@@ -1,4 +1,8 @@
-from src.domino import normalize_services, Simulator, load_yaml
+import sys, os
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "src")))
+
+from domino import normalize_services, Simulator, load_yaml
+
 import copy
 import json
 

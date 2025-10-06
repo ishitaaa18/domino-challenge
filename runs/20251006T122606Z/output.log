@@ -1,0 +1,2 @@
+[INFO]  {'msg': 'Run started (seed=42)', 'config': {'ticks': 30, 'threshold': 0.7, 'alpha': 0.8, 'cooldown': 3, 'heal_to': 0.9, 'seed': 42}}
+[INFO]  {'msg': 'All healthy at tick 0; stopping early'}

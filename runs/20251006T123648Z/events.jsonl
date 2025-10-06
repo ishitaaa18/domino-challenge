@@ -1,0 +1,3 @@
+{"tick": -1, "type": "INFO", "service": null, "payload": {"msg": "Run started (seed=1)", "config": {"ticks": 3, "threshold": 0.7, "alpha": 0.8, "cooldown": 1, "heal_to": 0.9, "seed": 1}}}
+{"tick": 0, "type": "DEGRADE", "service": "G", "payload": {"from": 0.99, "to": 0.7496907267662796, "cause": "initial"}}
+{"tick": 0, "type": "INFO", "service": null, "payload": {"msg": "All healthy at tick 0; stopping early"}}

@@ -1,0 +1,20 @@
+[INFO]  {'msg': 'Run started (seed=1)', 'config': {'ticks': 3, 'threshold': 0.95, 'alpha': 0.8, 'cooldown': 5, 'heal_to': 0.8, 'seed': 1}}
+[DEGRADE] G: 0.990 -> 0.750 (cause=initial) at T=0
+[ALERT] G fell below threshold (0.75 < 0.95) at T=0
+[DEGRADE] E: 0.990 -> 0.830 (cause=G) at T=0
+[ALERT] E fell below threshold (0.83 < 0.95) at T=0
+[DEGRADE] C: 0.990 -> 0.894 (cause=E) at T=0
+[ALERT] C fell below threshold (0.89 < 0.95) at T=0
+[BLAST] due to G → impacted: ['C', 'E']
+[DEGRADE] E: 0.830 -> 0.670 (cause=G) at T=1
+[DEGRADE] C: 0.894 -> 0.669 (cause=E) at T=1
+[BLAST] due to G → impacted: ['C', 'E']
+[DEGRADE] C: 0.669 -> 0.445 (cause=E) at T=1
+[BLAST] due to E → impacted: ['C']
+[DEGRADE] E: 0.670 -> 0.509 (cause=G) at T=2
+[DEGRADE] C: 0.445 -> 0.092 (cause=E) at T=2
+[BLAST] due to G → impacted: ['C', 'E']
+[DEGRADE] C: 0.092 -> 0.000 (cause=E) at T=2
+[BLAST] due to E → impacted: ['C']
+[SUGGESTION] roots=['G']; Remediate G first
+[PRIORITY] root=G blast_size=2 blast=['C', 'E']

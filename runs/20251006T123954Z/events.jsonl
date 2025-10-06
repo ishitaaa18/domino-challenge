@@ -1,0 +1,20 @@
+{"tick": -1, "type": "INFO", "service": null, "payload": {"msg": "Run started (seed=1)", "config": {"ticks": 3, "threshold": 0.95, "alpha": 0.8, "cooldown": 5, "heal_to": 0.8, "seed": 1}}}
+{"tick": 0, "type": "DEGRADE", "service": "G", "payload": {"from": 0.99, "to": 0.7496907267662796, "cause": "initial"}}
+{"tick": 0, "type": "ALERT", "service": "G", "payload": {"health": 0.7496907267662796, "cause": "initial"}}
+{"tick": 0, "type": "DEGRADE", "service": "E", "payload": {"from": 0.99, "to": 0.8297525814130237, "cause": "G"}}
+{"tick": 0, "type": "ALERT", "service": "E", "payload": {"health": 0.8297525814130237, "cause": "G"}}
+{"tick": 0, "type": "DEGRADE", "service": "C", "payload": {"from": 0.99, "to": 0.8938020651304189, "cause": "E"}}
+{"tick": 0, "type": "ALERT", "service": "C", "payload": {"health": 0.8938020651304189, "cause": "E"}}
+{"tick": 0, "type": "BLAST", "service": "G", "payload": {"impacted": ["C", "E"]}}
+{"tick": 1, "type": "DEGRADE", "service": "E", "payload": {"from": 0.8297525814130237, "to": 0.6695051628260473, "cause": "G"}}
+{"tick": 1, "type": "DEGRADE", "service": "C", "payload": {"from": 0.8938020651304189, "to": 0.6694061953912568, "cause": "E"}}
+{"tick": 1, "type": "BLAST", "service": "G", "payload": {"impacted": ["C", "E"]}}
+{"tick": 1, "type": "DEGRADE", "service": "C", "payload": {"from": 0.6694061953912568, "to": 0.44501032565209464, "cause": "E"}}
+{"tick": 1, "type": "BLAST", "service": "E", "payload": {"impacted": ["C"]}}
+{"tick": 2, "type": "DEGRADE", "service": "E", "payload": {"from": 0.6695051628260473, "to": 0.509257744239071, "cause": "G"}}
+{"tick": 2, "type": "DEGRADE", "service": "C", "payload": {"from": 0.44501032565209464, "to": 0.09241652104335146, "cause": "E"}}
+{"tick": 2, "type": "BLAST", "service": "G", "payload": {"impacted": ["C", "E"]}}
+{"tick": 2, "type": "DEGRADE", "service": "C", "payload": {"from": 0.09241652104335146, "to": 0.0, "cause": "E"}}
+{"tick": 2, "type": "BLAST", "service": "E", "payload": {"impacted": ["C"]}}
+{"tick": -1, "type": "SUGGESTION", "service": null, "payload": {"roots": ["G"], "suggestion": "Remediate G first"}}
+{"tick": -1, "type": "PRIORITY", "service": "G", "payload": {"blast_size": 2, "blast": ["C", "E"]}}

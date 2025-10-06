@@ -1,0 +1,3 @@
+[INFO]  {'msg': 'Run started (seed=1)', 'config': {'ticks': 3, 'threshold': 0.7, 'alpha': 0.8, 'cooldown': 1, 'heal_to': 0.9, 'seed': 1}}
+[DEGRADE] G: 0.990 -> 0.750 (cause=initial) at T=0
+[INFO]  {'msg': 'All healthy at tick 0; stopping early'}

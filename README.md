@@ -16,5 +16,19 @@
 4. Run tests:
    pytest -q
 
-5. Visualize last run:
-   python src/viz.py runs/<run_id>
+
+## Visualization
+
+After running a simulation:
+
+    python src/domino.py run --input sample/services.json --config config/config.yaml --fail service-G
+
+You can generate a simple graph visualization of the final state:
+
+    python src/viz.py runs/<latest_run_id>
+
+It will produce a file:
+
+    runs/<latest_run_id>/graph.png
+
+Nodes are shaded by final health — darker = less healthy.
